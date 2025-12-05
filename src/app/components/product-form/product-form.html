@@ -1,0 +1,19 @@
+<h2>{{ isEdit ? 'Modifier un produit' : 'Ajouter un produit' }}</h2>
+
+<form (ngSubmit)="saveProduct()">
+
+  <label>Nom :</label>
+  <input type="text" [(ngModel)]="product.name" name="name" required />
+
+  <label>Prix :</label>
+  <input type="number" [(ngModel)]="product.price" name="price" required />
+
+  <label>Quantité :</label>
+  <input type="number" [(ngModel)]="product.quantite" name="quantite" required />
+
+  <div style="display:flex; justify-content:flex-start; gap:10px; margin-top:15px;">
+    <button type="submit">Enregistrer</button>
+    <button routerLink="/products">Annuler</button>
+  </div>
+
+</form>

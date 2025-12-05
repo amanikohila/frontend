@@ -1,0 +1,121 @@
+/* Container centré */
+.table-container {
+  display: flex;
+  justify-content: center;
+  margin: 50px auto;
+  padding: 0 10px;
+}
+
+/* Table style moderne noir / gris */
+.big-table {
+  width: 95%;
+  max-width: 1400px;
+  border-radius: 15px;
+  overflow: hidden;
+  font-size: 1.15rem;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08); /* ombre subtile */
+  border-collapse: separate;
+  border-spacing: 0;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.big-table:hover {
+  transform: translateY(-3px); /* léger flottement */
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* Header noir avec texte blanc */
+.table-header {
+  background: #343a40; /* gris foncé / noir doux */
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 1rem;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* Lignes table alternées gris clair / blanc */
+.table-row:nth-child(odd) {
+  background-color: #f2f2f2; /* gris très clair */
+}
+
+.table-row:nth-child(even) {
+  background-color: #ffffff;
+}
+
+.table-row:hover {
+  background-color: #dcdcdc; /* hover gris doux */
+  transition: background 0.3s;
+}
+
+/* Cellules centrées avec padding et coins arrondis */
+thead th, tbody td {
+  text-align: center;
+  vertical-align: middle;
+  padding: 1rem 0.5rem;
+}
+
+/* Boutons modernes flat */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 0.45rem 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+/* Ajouter (vert) */
+.btn-add {
+  background: #28a745;
+  color: #fff;
+}
+
+.btn-add:hover {
+  background: #1e7e34;
+  transform: scale(1.05);
+}
+
+/* Modifier (gris foncé) */
+.btn-edit {
+  background: #6c757d; /* gris foncé */
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background: #5a6268;
+  transform: scale(1.05);
+}
+
+/* Supprimer (rouge) */
+.btn-delete {
+  background: #dc3545;
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background: #a71d2a;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .big-table {
+    font-size: 1rem;
+  }
+  .btn {
+    padding: 0.3rem 0.7rem;
+    font-size: 0.9rem;
+  }
+}
+.title {
+  font-size: 2rem;
+  color: #343a40; /* gris foncé */
+  display: flex;
+  align-items: center;
+  gap: 10px; /* espace entre icône et texte */
+  font-weight: 600;
+  margin-bottom: 30px;
+}

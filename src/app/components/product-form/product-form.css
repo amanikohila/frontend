@@ -1,0 +1,81 @@
+/* Form container */
+form {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Form title */
+form h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #007bff; /* bleu moderne */
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Labels */
+form label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #333333;
+}
+
+/* Inputs */
+form input[type="text"],
+form input[type="number"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* Buttons inside form */
+form button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.45rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 10px;
+}
+
+/* Enregistrer button (green) */
+form button[type="submit"] {
+  background: #28a745;
+  color: #fff;
+}
+
+form button[type="submit"]:hover {
+  background: #1e7e34;
+  transform: scale(1.05);
+}
+
+/* Annuler button (gray) */
+form button[routerLink] {
+  background: #6c757d;
+  color: #fff;
+  margin-left: 10px;
+}
+
+form button[routerLink]:hover {
+  background: #565e64;
+  transform: scale(1.05);
+}
